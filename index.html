@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Woojoung (Migo) Sea — Full-Stack Web Developer Portfolio showcasing React, Node.js, Express, MongoDB, Redux, and PWA applications."
+    />
+    <title>Woojoung (Migo) Sea | Full-Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav-bar" aria-label="Primary Navigation">
+        <a href="#top" class="brand">
+          <span class="brand-mark">MS</span>
+          <span>Migo Sea</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#project3">Project 3</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#architecture">Engineering Q&amp;A</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="themeToggle"
+            class="btn btn-outline btn-sm"
+            aria-label="Toggle color theme"
+          >
+            Dark Mode
+          </button>
+          <a
+            href="https://github.com/MigoSea"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            GitHub Profile
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero container">
+        <div class="hero-content">
+          <span class="badge">Westcliff University • Full-Stack Web Development Graduate</span>
+          <h1>Building Responsive Full-Stack Web Apps That Ship Cleanly.</h1>
+          <p class="hero-lead">
+            Hi, I&apos;m <strong>Woojoung (Migo) Sea</strong> — a Full-Stack Developer specializing in
+            <strong>React JS, Redux, Node.js, Express, MongoDB &amp; Mongoose</strong>, secure
+            authentication with session cookies, responsive SASS/Bootstrap UIs, and installable PWAs.
+          </p>
+          <div class="hero-cta">
+            <a href="#project3" class="btn btn-primary">Explore Flagship Project 3</a>
+            <a href="#projects" class="btn btn-outline">Browse All 9 Projects</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>10+</strong><span>Full-Stack &amp; React Apps</span></div>
+            <div><strong>MERN</strong><span>MongoDB • Express • React • Node</span></div>
+            <div><strong>HTTPS / PWA</strong><span>SSL Sessions &amp; Offline Support</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Project 3 Spotlight -->
+      <section id="project3" class="section container">
+        <div class="section-header">
+          <span class="section-eyebrow">Main Portfolio Capstone • Project 3</span>
+          <h2>FitPulse Fitness Studio &amp; Class Booking SPA</h2>
+          <p>
+            Full-stack MERN Single Page Application enabling studio members to register, log in with
+            persistent HTTP-only session cookies, submit validated booking forms, add/update studio
+            classes live on the view, and install as a mobile/tablet PWA over HTTPS.
+          </p>
+        </div>
+
+        <div class="spotlight-card">
+          <div class="spotlight-media">
+            <img
+              id="spotlightImg"
+              src="images/fitpulse_home.png"
+              alt="FitPulse Fitness Studio Class Schedule SPA preview"
+            />
+            <div class="spotlight-tabs" role="tablist" aria-label="FitPulse Views">
+              <button
+                type="button"
+                class="tab-btn active"
+                data-img="images/fitpulse_home.png"
+                data-caption="Interactive Schedule & Live Add/Update Controls (HTTPS)"
+              >
+                Class Schedule View
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                data-img="images/fitpulse_booking.png"
+                data-caption="Client + Server Booking Validation & Inline Status Updates"
+              >
+                Validated Booking Form
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                data-img="images/fitpulse_mobile_pwa.png"
+                data-caption="Multi-Device Tablet (768px) & Standalone Mobile PWA"
+              >
+                Multi-Device PWA
+              </button>
+            </div>
+            <p id="spotlightCaption" class="media-caption">
+              Interactive Schedule &amp; Live Add/Update Controls (HTTPS)
+            </p>
+          </div>
+
+          <div class="spotlight-info">
+            <div class="pill-group">
+              <span class="tech-pill">React 18 SPA</span>
+              <span class="tech-pill">Express + Mongoose</span>
+              <span class="tech-pill">MongoDB Atlas</span>
+              <span class="tech-pill">SASS + Bootstrap 5</span>
+              <span class="tech-pill">RBAC Auth &amp; Cookies</span>
+              <span class="tech-pill">HTTPS / SSL</span>
+              <span class="tech-pill">PWA Service Worker</span>
+            </div>
+
+            <h3>Key Engineering Highlights</h3>
+            <ul class="feature-list">
+              <li>
+                <strong>Live View Mutations:</strong> Add and edit studio classes or active member
+                bookings directly on the SPA view via REST APIs without full page reloads.
+              </li>
+              <li>
+                <strong>Authentication &amp; Authorization:</strong> Bcrypt password hashing,
+                server-side <code>express-session</code> + <code>connect-mongo</code> HTTP-only
+                cookies, plus Member vs. Trainer RBAC guards.
+              </li>
+              <li>
+                <strong>Dual Validation:</strong> Field-level feedback on React intake forms paired
+                with structured Express backend schema validation.
+              </li>
+              <li>
+                <strong>Multi-Device PWA:</strong> <code>manifest.json</code> + offline caching
+                Service Worker tested across desktop, tablet, and smartphone breakpoints.
+              </li>
+            </ul>
+
+            <div class="card-links">
+              <a
+                href="https://github.com/MigoSea/project3-fitpulse"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                View Source on GitHub
+              </a>
+              <a
+                href="https://project3-fitpulse.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Live HTTPS Demo (Render)
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- All Bootcamp Projects Grid -->
+      <section id="projects" class="section container">
+        <div class="section-header">
+          <span class="section-eyebrow">Bootcamp Collection</span>
+          <h2>Projects &amp; Full-Stack Applications</h2>
+          <p>
+            Selected Module 5 &amp; Module 6 engineering builds demonstrating REST CRUD APIs, MongoDB
+            persistence, Redux state architecture, and responsive UI engineering.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="mern">Full-Stack MERN</button>
+          <button type="button" class="filter-btn" data-filter="react">React &amp; Hooks</button>
+          <button type="button" class="filter-btn" data-filter="redux">Redux &amp; Routing</button>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </section>
+
+      <!-- Skills Matrix (Slide 6 Coverage) -->
+      <section id="skills" class="section container">
+        <div class="section-header">
+          <span class="section-eyebrow">Technical Stack</span>
+          <h2>Core Bootcamp Competencies</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Front-End Architecture</h3>
+            <p>
+              HTML5, CSS3, ES6+ JavaScript, Bootstrap 4/5, SASS/SCSS, Responsive Web Design (RWD),
+              React JS, Vue.js, jQuery, MVC/MVVM Patterns
+            </p>
+          </article>
+          <article class="skill-card">
+            <h3>Back-End &amp; Persistence</h3>
+            <p>
+              Node.js, Express.js, RESTful APIs, MongoDB Atlas, Mongoose ODM, NoSQL Modeling,
+              Authentication &amp; Authorization, Session &amp; HTTP-only Cookies, SSL/TLS
+            </p>
+          </article>
+          <article class="skill-card">
+            <h3>Full-Stack State &amp; Tooling</h3>
+            <p>
+              React Router v5/v6, Redux, Redux Toolkit, Redux Thunk Middleware, OAuth Flows,
+              Progressive Web Apps (PWA), Git/GitHub, Cloud Hosting (Render / GitHub Pages)
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Slide 7 Engineering Reflections Accordion -->
+      <section id="architecture" class="section container">
+        <div class="section-header">
+          <span class="section-eyebrow">Architecture Concepts</span>
+          <h2>Full-Stack Engineering Foundations</h2>
+          <p>Concise architectural perspectives from completing Projects 1, 2 &amp; 3.</p>
+        </div>
+        <div id="qaAccordion" class="qa-list"></div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section container">
+        <div class="contact-card">
+          <h2>Connect With Migo Sea</h2>
+          <p>
+            Open to Full-Stack Developer, Front-End React Engineer, and Junior Software Engineering
+            opportunities.
+          </p>
+          <div class="card-links">
+            <a
+              href="https://github.com/MigoSea"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              github.com/MigoSea
+            </a>
+            <a
+              href="https://github.com/MigoSea/project3-fitpulse"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Project 3 Repository
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Woojoung (Migo) Sea • Full-Stack Web Development Portfolio</span>
+        <span>Built with Semantic HTML5, CSS3, Responsive Grid &amp; Vanilla ES6 JS</span>
+      </div>
+    </footer>
+
+    <!-- Screenshot Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox" role="dialog" aria-modal="true" hidden>
+      <div class="lightbox-content">
+        <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close preview">
+          &times;
+        </button>
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox-meta">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
